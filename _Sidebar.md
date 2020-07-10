@@ -5,6 +5,7 @@
   * [[Common Issues|Common-Issues]]
 * **Quick Guide**
   * [[Getting Started]]
+  * [[Finding an Element]]
 * **Elements**
   * [[Context Menu|ContextMenu]]
   * [[Menu]]
@@ -22,3 +23,5 @@
   * [[Touch]]
 * **Tools**
   * [[SHInspect]]
+* **Debugging**
+  * [[Logging]]
