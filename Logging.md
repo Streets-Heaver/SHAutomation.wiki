@@ -1,0 +1,1 @@
+LoggingService, Log4Net.elasticsearch, custom loggers, etc
