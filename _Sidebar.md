@@ -4,7 +4,7 @@
   * [[FAQ]]
   * [[Common Issues|Common-Issues]]
 * **Quick Guide**
-  * [[Introduction]]
+  * [[Getting Started]]
 * **Elements**
   * [[Context Menu|ContextMenu]]
   * [[Menu]]
