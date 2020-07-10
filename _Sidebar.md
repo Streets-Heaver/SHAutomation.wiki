@@ -21,5 +21,4 @@
   * [[Keyboard]]
   * [[Touch]]
 * **Tools**
-  * [[TestUtilities]]
-  * [[FlaUInspect]]
+  * [[SHInspect]]
