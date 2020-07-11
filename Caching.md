@@ -4,7 +4,7 @@ Caching allows you to find elements extremely quickly if you have found that ele
 ### How it works
 When an element is found using the ```Find``` method the XPath to that element is stored. XPaths points to the exact location of that element within the applications visual tree and with the XPath we can avoid traversing the visual tree (a very slow operation) and retrieve the UI element directly. Cached XPaths can be saved either locally to ```AppData``` or to a Redis instance so subsequent finds can use the previously cached XPaths for lookup. Without any configuration ```Find``` will add to a temporary cache and retrieve elements using their previously cached XPath however these are not persisted between test runs, the real strength is saving the cache for use by test runs in the future.
 
-#### Basic Cache Retrieval
+#### Basic Use
 Subsequent calls to ```Find``` using the same Automation Id/Condition will pull from the temporary cache.
 ```csharp
 using var application = Application.Launch("C:\\ApplicationPath\\Application.exe");
