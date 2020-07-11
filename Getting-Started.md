@@ -19,8 +19,10 @@ using SHAutomation.UIA3;
 
 using var application = Application.Launch("C:\\ApplicationPath\\Application.exe");
 using var automation = new UIA3Automation();
-var window = application.GetMainWindow(automation);
-var element = window.Find("elementAutomationId");
+{
+    var window = application.GetMainWindow(automation);
+    var element = window.Find("elementAutomationId");
+}
 ```
 #### ProcessStartInfo
 If you need to start your application using specific command parameters this is the easiest way to do it. 
@@ -29,8 +31,10 @@ using SHAutomation.UIA3;
 
 using var application = Application.Launch(new ProcessStartInfo("C:\\ApplicationPath\\Application.exe", "-aut"));
 using var automation = new UIA3Automation();
-var window = application.GetMainWindow(automation);
-var element = window.Find("elementAutomationId");
+{
+    var window = application.GetMainWindow(automation);
+    var element = window.Find("elementAutomationId");
+}
 ```
 
 ### Attaching to an existing application
@@ -41,8 +45,10 @@ using SHAutomation.UIA3;
 var process = Process.GetProcesses().Where(x => x.ProcessName == "ApplicationName").First();
 using var application = Application.Attach(process);
 using var automation = new UIA3Automation();
-var window = application.GetMainWindow(automation);
-var element = window.Find("elementAutomationId");
+{
+    var window = application.GetMainWindow(automation);
+    var element = window.Find("elementAutomationId");
+}
 ```
 
 ### AttachOrLaunch
@@ -53,6 +59,8 @@ using SHAutomation.UIA3;
 var process = Process.GetProcesses().Where(x => x.ProcessName == "ApplicationName").First();
 using var application = Application.AttachOrLaunch(process);
 using var automation = new UIA3Automation();
-var window = application.GetMainWindow(automation);
-var element = window.Find("elementAutomationId");
+{
+    var window = application.GetMainWindow(automation);
+    var element = window.Find("elementAutomationId");
+}
 ```
