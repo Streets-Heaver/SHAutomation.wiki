@@ -12,7 +12,6 @@
   * [[Menu]]
 * **Components**
   * [[Application]]
-  * [[Searching]]
   * [[Caching]]
   * [[Capturing]]
   * [[TreeWalker]]
