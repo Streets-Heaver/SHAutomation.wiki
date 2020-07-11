@@ -1,4 +1,14 @@
 ## Getting Started
+### Installing SHAutomation
+SHAutomation is distributed as a Nuget package, a link to the package page can be found [here](https://www.nuget.org/packages/SHAutomation). Install by either using the Nuget package manager within Visual Studio or through the package manager console.
+```
+Install-Package SHAutomation
+```
+Once installed add a using for ```SHAutomation.UIA3``` e.g.
+```
+using SHAutomation.UIA3;
+```
+
 ### Starting an application
 SHAutomation supports starting Windows applications as well as Windows Store apps. There are a few different ways to start applications and these methods are documented below.
 
