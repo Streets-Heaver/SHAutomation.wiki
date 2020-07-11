@@ -6,6 +6,7 @@
 * **Quick Guide**
   * [[Getting Started]]
   * [[Finding an Element]]
+  * [[Element interaction]]
 * **Elements**
   * [[Context Menu|ContextMenu]]
   * [[Menu]]
