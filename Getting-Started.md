@@ -37,6 +37,18 @@ using var automation = new UIA3Automation();
 }
 ```
 
+#### Windows Store Application
+To attach to a Windows Store Application use ```LaunchStoreApp``` 
+```csharp
+using SHAutomation.UIA3;
+
+using var application = Application.LaunchStoreApp("Microsoft.WindowsCalculator_8wekyb3d8bbwe!App");
+using var automation = new UIA3Automation();
+{
+    var window = application.GetMainWindow(automation);
+}
+```
+
 ### Attaching to an existing application
 If the application you wish to interact with is already running then use the ```Attach``` method. This is called in a very similar way to ```Launch``` by either passing a path to the EXE or finding the process and passing it to ```Attach```.
 ```csharp
