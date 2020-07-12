@@ -1,4 +1,4 @@
-Welcome to the **SHAutomation** - A C# library for interacting with Windows applications.
+Welcome to **SHAutomation** - A C# library for interacting with Windows applications.
 
 This wiki is the main source of documentation for developers working with SHAutomation. SHAutomation is a .NET library to help with writing automated UI tests for Windows application. 
 
